@@ -30,5 +30,5 @@ const collection = require('@motorcycle/collection')
 ## Next Steps
 
 1. Read the [tutorial](Tutorial)
-2. Check out the [reference](Reference) section
-3. Refer to the [API quick reference](API Quick Reference) while coding
+2. Refer to the [API quick reference](API - Quick Reference) while coding
+3. Check out the [detailed reference](API - Detailed Reference) section for deeper understanding of API methods
