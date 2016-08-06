@@ -47,3 +47,11 @@ const emptyList = Collection({
     }
   }]
 });
+
+// And then:
+const newList = emptyList.add('video', {title: 'To Kill A Mockingbird', year: 1962});
+```
+
+Notice that the `fn` property has been omitted, as the custom `instantiate` function calls the component function directly. The reason you normally need to specify the component function when defining a type is because otherwise the `Collection` instance won't know how to create your sinks when you pass it a new input, and the default implementation of the `instantiate` function looks for the `fn` property.
+
+Naturally you could also do the equivalent of the above example, but via the `define` function.
