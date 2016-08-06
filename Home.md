@@ -1,0 +1,6 @@
+# Component Collections for [Motor]Cycle.js
+
+[![Build Status](https://travis-ci.org/motorcyclejs/collection.svg?branch=master)](https://travis-ci.org/motorcyclejs/collection)
+[![Gitter](https://badges.gitter.im/Join%20Chat.svg)](https://gitter.im/cyclejs/core)
+
+This is a library to make management of collections of child components much easier, and was inspired by [Nick Johnstone](https://github.com/Widdershin)'s excellent [collection](https://github.com/cyclejs/collection) library for [Cycle.js](http://cycle.js.org/) and [xstream](https://github.com/staltz/xstream). It's based on [Most.js](https://github.com/cujojs/most) streams (as are all Motorcycle packages) and while it shares some similarities with [cycle/collection](https://github.com/cyclejs/collection), it was written from scratch as a universal way to manage and combine sets of child components in general, whether they're known about in advance, such as the different sections of a web page, or dynamically changing in length, such as for a live stream of messages.
