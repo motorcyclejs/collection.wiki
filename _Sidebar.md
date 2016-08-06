@@ -9,5 +9,5 @@
 - [Taking control of a component's lifecycle within a list](Taking control of a component's lifecycle within a list)
 
 API Reference
-- [Quick Reference](API: Quick Reference)
-- [Detailed Reference](API: Detailed Reference)
+- [Quick Reference](API - Quick Reference)
+- [Detailed Reference](API - Detailed Reference)
